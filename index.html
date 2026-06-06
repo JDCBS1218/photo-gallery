@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>江 · 摄影</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ====== Header ====== -->
+  <header class="site-header">
+    <div class="header-inner">
+      <h1 class="site-title">江</h1>
+      <p class="site-subtitle">摄影 · 所见</p>
+      <nav class="filters">
+        <button class="filter-btn active" data-filter="all">全部</button>
+        <button class="filter-btn" data-filter="黑白">黑白</button>
+        <button class="filter-btn" data-filter="暖调">暖调</button>
+        <button class="filter-btn" data-filter="街拍">街拍</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ====== Hero ====== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg" id="hero-bg"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-text">
+      <p class="hero-quote" id="hero-quote"></p>
+      <p class="hero-meta" id="hero-meta"></p>
+    </div>
+  </section>
+
+  <!-- ====== Gallery ====== -->
+  <main>
+    <div class="gallery" id="gallery"></div>
+  </main>
+
+  <!-- ====== Lightbox ====== -->
+  <div class="lightbox" id="lightbox">
+    <span class="lightbox-close">&times;</span>
+    <span class="lightbox-prev">‹</span>
+    <span class="lightbox-next">›</span>
+    <div class="lightbox-content">
+      <img src="" alt="" id="lightbox-img">
+      <div class="lightbox-info">
+        <p class="lightbox-title" id="lightbox-title"></p>
+        <p class="lightbox-date" id="lightbox-date"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ====== Footer ====== -->
+  <footer class="site-footer">
+    <p>© 2026 江 · 摄影作品</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

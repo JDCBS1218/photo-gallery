@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# System
+Thumbs.db
+.DS_Store
+*.swp
+
+# Gallery cache (photos are generated, but source originals aren't in repo)
+# The photos/ and thumbnails/ are committed for GitHub Pages
+# If you want them excluded, uncomment:
+# photos/
+# thumbnails/
